@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Admission.unity
+    guid: e6017a5618472df0dba4a55973f79ba8
+  - enabled: 1
+    path: Assets/Scenes/CharacterCreation.unity
+    guid: ad56549efa1e3cf6553821ac386e9b77
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: d5cd0ce1304f8556ba4cdca24dec8485
+  - enabled: 1
+    path: Assets/Scenes/Battlefield.unity
+    guid: a9de2930b80e12af0eaffb727d17023e
+  - enabled: 1
+    path: Assets/Scenes/GachaAndFormation.unity
+    guid: eb4a94c3dbe0d9716af9f09b9ddae55f
+  - enabled: 1
+    path: Assets/Scenes/EndlessMode.unity
+    guid: 1d761e5b1891aa63a2f8e77084d3008f
+  - enabled: 1
+    path: Assets/Scenes/Results.unity
+    guid: fbf1f1443359aea0967928986cdf7d40
+  - enabled: 1
+    path: Assets/Scenes/PrefabShowcase.unity
+    guid: 5c1ff343d3360b478a0eb3fb314bef84
+  m_configObjects: {}
